@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hide & Seek Multiplayer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🏃 Hide & Seek Multiplayer</h1>
+  <p><strong>Timer:</strong> <span id="timer">60</span></p>
+  <p><strong>Status:</strong> <span id="status">Waiting...</span></p>
+
+  <div id="roleSelect">
+    <button onclick="join('seeker')">Join as Seeker</button>
+    <button onclick="join('hider')">Join as Hider</button>
+  </div>
+
+  <div id="controls" style="display:none;">
+    <button onclick="startGame()">Start Game</button>
+  </div>
+
+  <div id="gameArea"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
